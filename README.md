@@ -5,6 +5,7 @@ My consistent works in coding and DSA
 ## Array
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/VikneshwaranNv/Leetcode_solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/VikneshwaranNv/Leetcode_solutions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/VikneshwaranNv/Leetcode_solutions/tree/master/0287-find-the-duplicate-number) |
 ## Two Pointers
@@ -15,10 +16,12 @@ My consistent works in coding and DSA
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/VikneshwaranNv/Leetcode_solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/VikneshwaranNv/Leetcode_solutions/tree/master/0287-find-the-duplicate-number) |
 ## Bit Manipulation
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/VikneshwaranNv/Leetcode_solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/VikneshwaranNv/Leetcode_solutions/tree/master/0287-find-the-duplicate-number) |
 ## Pigeonhole Principle
 |  |
@@ -28,4 +31,16 @@ My consistent works in coding and DSA
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/VikneshwaranNv/Leetcode_solutions/tree/master/0287-find-the-duplicate-number) |
+## Hash Table
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/VikneshwaranNv/Leetcode_solutions/tree/master/0268-missing-number) |
+## Math
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/VikneshwaranNv/Leetcode_solutions/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/VikneshwaranNv/Leetcode_solutions/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
