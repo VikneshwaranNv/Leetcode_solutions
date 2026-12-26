@@ -52,4 +52,20 @@ My consistent works in coding and DSA
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/VikneshwaranNv/Leetcode_solutions/tree/master/0258-add-digits) |
+## Tree
+|  |
+| ------- |
+| [0112-path-sum](https://github.com/VikneshwaranNv/Leetcode_solutions/tree/master/0112-path-sum) |
+## Depth-First Search
+|  |
+| ------- |
+| [0112-path-sum](https://github.com/VikneshwaranNv/Leetcode_solutions/tree/master/0112-path-sum) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0112-path-sum](https://github.com/VikneshwaranNv/Leetcode_solutions/tree/master/0112-path-sum) |
+## Binary Tree
+|  |
+| ------- |
+| [0112-path-sum](https://github.com/VikneshwaranNv/Leetcode_solutions/tree/master/0112-path-sum) |
 <!---LeetCode Topics End-->
