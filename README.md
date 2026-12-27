@@ -5,6 +5,7 @@ My consistent works in coding and DSA
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/VikneshwaranNv/Leetcode_solutions/tree/master/0001-two-sum) |
 | [0268-missing-number](https://github.com/VikneshwaranNv/Leetcode_solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/VikneshwaranNv/Leetcode_solutions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/VikneshwaranNv/Leetcode_solutions/tree/master/0287-find-the-duplicate-number) |
@@ -34,6 +35,7 @@ My consistent works in coding and DSA
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/VikneshwaranNv/Leetcode_solutions/tree/master/0001-two-sum) |
 | [0268-missing-number](https://github.com/VikneshwaranNv/Leetcode_solutions/tree/master/0268-missing-number) |
 ## Math
 |  |
